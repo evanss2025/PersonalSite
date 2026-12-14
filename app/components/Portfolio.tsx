@@ -39,7 +39,7 @@ const sections: SectionData[] = [
   {
     section: { href: "#modelling", label: "Modelling", count: "02"},
     items: [
-      { title: "Veil Sur Assets", description: "In charge of all 3D asstes for Cornell's DGA Studios annual game, The Veil Sur.", image: "/elevator.png", techStack: ["Blender", "3D Modelling"], link:"https://drive.google.com/file/d/1i7n8KdmHh_T9FLxb1BOLszhvBScGNHqF/view?usp=sharing", videoLink:"https://drive.google.com/file/d/1Gg-Zzzc6XAJoURlN0znbJVmuolD01bgL/view?usp=sharing" },
+      { title: "Veil Sur Assets", description: "In charge of all 3D asstes for Cornell's DGA Studios annual game, The Veil Sur.", image: "/elevator.png", techStack: ["Blender", "3D Modelling"], link:"https://docs.google.com/presentation/d/1pz3zmK2GvLZSbp0Em5YjfYSNFSiRn2WY53nLMGYII9k/edit?usp=sharing", videoLink:"https://drive.google.com/file/d/1Gg-Zzzc6XAJoURlN0znbJVmuolD01bgL/view?usp=sharing" },
       { title: "Practice Body and Face Modelling", description: "Created to practice modelling human anatomy, sculpting, rigging, and retopology.", image: "/face.png", techStack: ["Blender", "3D Modelling", "Retopology", "Sculpting", "Rigging"], link:"https://drive.google.com/file/d/1JgnCWGU5S2mG2-FeaD10or23X7XTh4T3/view?usp=sharing" },
       { title: "Magician Hat", description: "Created to practice image textures and model composition. Designed low poly for game engine use.", image: "/rabithatimg2.png", techStack: ["Blender", "3D Modelling"] },
     ],
